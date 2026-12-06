@@ -333,6 +333,7 @@
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [4102-count-valid-substrings-i](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/4102-count-valid-substrings-i) |
 ## Design
 |  |
 | ------- |
@@ -460,6 +461,7 @@
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+| [4102-count-valid-substrings-i](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/4102-count-valid-substrings-i) |
 ## Brainteaser
 |  |
 | ------- |
