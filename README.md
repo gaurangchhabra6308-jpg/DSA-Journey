@@ -199,6 +199,7 @@
 | [0055-jump-game](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0152-maximum-product-subarray](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0213-house-robber-ii) |
 | [0877-stone-game](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0877-stone-game) |
@@ -216,6 +217,7 @@
 | [0090-subsets-ii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0152-maximum-product-subarray](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0213-house-robber-ii) |
 | [0216-combination-sum-iii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0216-combination-sum-iii) |
