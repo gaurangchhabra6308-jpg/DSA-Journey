@@ -195,6 +195,7 @@
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0045-jump-game-ii) |
+| [0053-maximum-subarray](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -209,6 +210,7 @@
 | [0039-combination-sum](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0040-combination-sum-ii) |
 | [0045-jump-game-ii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0045-jump-game-ii) |
+| [0053-maximum-subarray](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0090-subsets-ii) |
@@ -310,6 +312,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0347-top-k-frequent-elements](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0347-top-k-frequent-elements) |
