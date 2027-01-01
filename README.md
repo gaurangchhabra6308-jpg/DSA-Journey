@@ -213,6 +213,7 @@
 | [0045-jump-game-ii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0055-jump-game) |
+| [0075-sort-colors](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -266,6 +267,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0075-sort-colors) |
 | [0347-top-k-frequent-elements](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0347-top-k-frequent-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0475-heaters](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0475-heaters) |
@@ -375,6 +377,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0086-partition-list) |
 | [0143-reorder-list](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0143-reorder-list) |
 | [0475-heaters](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0475-heaters) |
@@ -508,4 +511,12 @@
 | [0078-subsets](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0216-combination-sum-iii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/gaurangchhabra6308-jpg/DSA-Journey/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
